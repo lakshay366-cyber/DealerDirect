@@ -7,7 +7,7 @@ export const SITE_CONFIG = {
   brandName: process.env.NEXT_PUBLIC_BRAND_NAME?.trim() || 'DirectDealer',
   /** Admin WhatsApp number in E.164 digits without "+" (format: 9198XXXXXXXX) */
   adminWhatsApp:
-    process.env.NEXT_PUBLIC_ADMIN_WHATSAPP?.replace(/\D/g, '') || '919800000000',
+    process.env.NEXT_PUBLIC_ADMIN_WHATSAPP?.replace(/\D/g, '') || '919318432356',
   siteUrl: (
     process.env.NEXT_PUBLIC_SITE_URL?.trim() || 'https://directdealer.in'
   ).replace(/\/$/, ''),
