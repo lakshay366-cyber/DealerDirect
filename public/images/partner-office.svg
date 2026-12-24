@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="pBg" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E2A4D"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="pCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" rx="24" fill="url(#pBg)"/>
+  <circle cx="670" cy="110" r="170" fill="#F59E0B" fill-opacity="0.16"/>
+  <circle cx="110" cy="520" r="180" fill="#10B981" fill-opacity="0.18"/>
+
+  <!-- Glass office skyline backdrop -->
+  <g fill="#FFFFFF" fill-opacity="0.08">
+    <rect x="60" y="250" width="90" height="350" rx="6"/>
+    <rect x="175" y="170" width="110" height="430" rx="6"/>
+    <rect x="315" y="220" width="95" height="380" rx="6"/>
+    <rect x="440" y="120" width="125" height="480" rx="6"/>
+    <rect x="595" y="190" width="125" height="410" rx="6"/>
+  </g>
+
+  <!-- Stylized Commercial Agency Preview Dashboard Cards -->
+  <!-- Main Agency Listing Mockup -->
+  <rect x="115" y="125" width="445" height="235" rx="18" fill="#FFFFFF" fill-opacity="0.96"/>
+  <rect x="115" y="125" width="445" height="8" rx="4" fill="#F59E0B"/>
+  <rect x="148" y="160" width="58" height="58" rx="14" fill="#0B1F3A"/>
+  <rect x="163" y="178" width="28" height="22" rx="4" fill="#F59E0B"/>
+  <rect x="224" y="166" width="210" height="18" rx="9" fill="#0F172A"/>
+  <rect x="224" y="196" width="145" height="12" rx="6" fill="#94A3B8"/>
+  <rect x="454" y="166" width="76" height="26" rx="13" fill="#FFFBEB"/>
+  <circle cx="472" cy="179" r="6" fill="#F59E0B"/>
+  <rect x="484" y="175" width="32" height="8" rx="4" fill="#B45309"/>
+
+  <!-- Mock Call & WhatsApp Buttons -->
+  <rect x="148" y="248" width="180" height="46" rx="10" fill="#1D4ED8"/>
+  <rect x="195" y="266" width="86" height="10" rx="5" fill="#FFFFFF"/>
+  <rect x="344" y="248" width="184" height="46" rx="10" fill="#059669"/>
+  <rect x="386" y="266" width="100" height="10" rx="5" fill="#FFFFFF"/>
+
+  <rect x="148" y="314" width="380" height="12" rx="6" fill="#E2E8F0"/>
+  <rect x="148" y="334" width="240" height="10" rx="5" fill="#CBD5E1"/>
+
+  <!-- Floating Performance Callout Card -->
+  <rect x="435" y="325" width="255" height="150" rx="18" fill="url(#pCard)" stroke="#FFFFFF" stroke-opacity="0.26" stroke-width="1.5"/>
+  <rect x="462" y="352" width="120" height="11" rx="5.5" fill="#FFFFFF" fill-opacity="0.72"/>
+  <!-- Upward bar chart -->
+  <rect x="466" y="424" width="28" height="28" rx="6" fill="#60A5FA"/>
+  <rect x="508" y="408" width="28" height="44" rx="6" fill="#3B82F6"/>
+  <rect x="550" y="390" width="28" height="62" rx="6" fill="#34D399"/>
+  <rect x="592" y="372" width="28" height="80" rx="6" fill="#10B981"/>
+  <rect x="634" y="356" width="28" height="96" rx="6" fill="#F59E0B"/>
+
+  <!-- Floating Sector Pill -->
+  <rect x="95" y="392" width="255" height="72" rx="16" fill="#0B1F3A" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.5"/>
+  <circle cx="132" cy="428" r="18" fill="#10B981" fill-opacity="0.2"/>
+  <circle cx="132" cy="428" r="8" fill="#10B981"/>
+  <rect x="166" y="414" width="150" height="12" rx="6" fill="#FFFFFF"/>
+  <rect x="166" y="434" width="108" height="9" rx="4.5" fill="#93C5FD"/>
+</svg>

@@ -25,6 +25,8 @@ export interface Area {
   buyerTips: string[];
   faqs: DealerFaq[];
   coverageNote?: string;
+  imagePath: string;
+  imageAlt: string;
 }
 
 export interface Dealer {

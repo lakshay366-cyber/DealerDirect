@@ -68,7 +68,6 @@ export function DealerDirectory({
   const [urlHydrated, setUrlHydrated] = useState(false);
   const searchRef = useRef<HTMLInputElement>(null);
 
-  // Hydrate URL query parameters after mount so initial static HTML renders all dealers cleanly
   useEffect(() => {
     const readFromUrl = () => {
       const params = new URLSearchParams(window.location.search);
@@ -248,9 +247,9 @@ export function DealerDirectory({
 
   return (
     <div className="w-full">
-      {/* Sticky Filter Toolbar below Navbar */}
-      <div className="sticky top-14 z-30 -mx-4 border-b border-[#ebebeb] bg-[#fafafa]/95 px-4 py-3 backdrop-blur-md sm:mx-0 sm:rounded-[12px] sm:border sm:bg-white/95 sm:px-4 sm:py-3.5 sm:shadow-[0px_1px_1px_rgba(0,0,0,0.04)]">
-        {/* Row 1: Quick Filter Pills */}
+      {/* Sticky Elevated Filter Toolbar below h-16 Navbar */}
+      <div className="sticky top-16 z-30 -mx-4 border-b border-[#e2e8f0] bg-white/95 px-4 py-3.5 shadow-[0px_6px_20px_-10px_rgba(11,31,58,0.12)] backdrop-blur-md sm:mx-0 sm:rounded-2xl sm:border sm:px-4 sm:py-4">
+        {/* Row 1: Commercial Filter Pills */}
         <div
           role="tablist"
           aria-label="Filter dealers"
@@ -274,16 +273,18 @@ export function DealerDirectory({
                     label: tab.value,
                   });
                 }}
-                className={`inline-flex h-8 shrink-0 items-center gap-1.5 rounded-full px-3.5 text-[13px] font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0070f3] focus-visible:ring-offset-1 ${
+                className={`inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full px-3.5 text-[13px] font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1d4ed8] focus-visible:ring-offset-1 ${
                   isSelected
-                    ? 'bg-[#171717] text-white'
-                    : 'border border-[#ebebeb] bg-white text-[#4d4d4d] hover:border-[#d4d4d4] hover:text-[#171717]'
+                    ? 'bg-[#0b1f3a] text-white shadow-xs'
+                    : 'border border-[#e2e8f0] bg-[#f8fafc] text-[#334155] hover:border-[#1d4ed8]/40 hover:bg-[#eff6ff] hover:text-[#1d4ed8]'
                 }`}
               >
                 <span>{tab.label}</span>
                 <span
-                  className={`font-mono text-[11px] tabular-nums ${
-                    isSelected ? 'text-white/75' : 'text-[#666666]'
+                  className={`rounded-full px-1.5 py-0.5 font-mono text-[10px] font-bold tabular-nums ${
+                    isSelected
+                      ? 'bg-white/20 text-white'
+                      : 'bg-white text-[#475569]'
                   }`}
                 >
                   {formatNumber(count)}
@@ -300,7 +301,7 @@ export function DealerDirectory({
               Search property dealers in {area.name}
             </label>
             <Search
-              className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[#666666]"
+              className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#1d4ed8]"
               aria-hidden="true"
             />
             <input
@@ -313,7 +314,7 @@ export function DealerDirectory({
               placeholder={`Search ${area.name} dealer name, sector, address, or phone…`}
               autoComplete="off"
               spellCheck={false}
-              className="h-10 w-full rounded-[6px] border border-[#ebebeb] bg-[#fafafa] pl-9 pr-9 text-[14px] text-[#171717] placeholder:text-[#737373] transition-colors focus:border-[#171717] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#0070f3]/20"
+              className="h-11 w-full rounded-xl border border-[#cbd5e1] bg-[#f8fafc] pl-10 pr-9 text-[14px] text-[#0f172a] placeholder:text-[#64748b] transition-colors focus:border-[#1d4ed8] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#1d4ed8]/20"
             />
             {query && (
               <button
@@ -323,7 +324,7 @@ export function DealerDirectory({
                   searchRef.current?.focus();
                 }}
                 aria-label="Clear dealer search"
-                className="absolute right-2 top-1/2 inline-flex h-6 w-6 -translate-y-1/2 items-center justify-center rounded-[4px] text-[#666666] transition-colors hover:bg-[#ebebeb] hover:text-[#171717] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0070f3]"
+                className="absolute right-2.5 top-1/2 inline-flex h-6 w-6 -translate-y-1/2 items-center justify-center rounded-md text-[#64748b] transition-colors hover:bg-[#e2e8f0] hover:text-[#0f172a] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1d4ed8]"
               >
                 <X className="h-3.5 w-3.5" aria-hidden="true" />
               </button>
@@ -332,12 +333,12 @@ export function DealerDirectory({
 
           <div className="grid grid-cols-2 gap-2 sm:flex sm:items-center lg:shrink-0">
             {/* Sector Dropdown */}
-            <div className="relative min-w-0 sm:w-[210px]">
+            <div className="relative min-w-0 sm:w-[215px]">
               <label htmlFor="dealer-sector-select" className="sr-only">
                 Filter by sector or locality
               </label>
               <MapPin
-                className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-[#666666]"
+                className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-[#1d4ed8]"
                 aria-hidden="true"
               />
               <select
@@ -353,7 +354,7 @@ export function DealerDirectory({
                     label: e.target.value,
                   });
                 }}
-                className="h-10 w-full appearance-none rounded-[6px] border border-[#ebebeb] bg-white pl-8 pr-7 text-[13px] font-medium text-[#171717] transition-colors hover:border-[#d4d4d4] focus:border-[#171717] focus:outline-none focus:ring-2 focus:ring-[#0070f3]/20"
+                className="h-11 w-full appearance-none rounded-xl border border-[#cbd5e1] bg-white pl-8 pr-7 text-[13px] font-semibold text-[#0b1f3a] transition-colors hover:border-[#1d4ed8]/50 focus:border-[#1d4ed8] focus:outline-none focus:ring-2 focus:ring-[#1d4ed8]/20"
               >
                 <option value="All">All Sectors ({dealers.length})</option>
                 {sectors.map((s) => (
@@ -364,19 +365,19 @@ export function DealerDirectory({
               </select>
               <span
                 aria-hidden="true"
-                className="pointer-events-none absolute right-2.5 top-1/2 -translate-y-1/2 text-[10px] text-[#666666]"
+                className="pointer-events-none absolute right-2.5 top-1/2 -translate-y-1/2 text-[10px] text-[#64748b]"
               >
                 ▾
               </span>
             </div>
 
             {/* Sort Dropdown */}
-            <div className="relative min-w-0 sm:w-[172px]">
+            <div className="relative min-w-0 sm:w-[178px]">
               <label htmlFor="dealer-sort-select" className="sr-only">
                 Sort dealers
               </label>
               <SlidersHorizontal
-                className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-[#666666]"
+                className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-[#0b1f3a]"
                 aria-hidden="true"
               />
               <select
@@ -389,7 +390,7 @@ export function DealerDirectory({
                     setSortBy(val);
                   }
                 }}
-                className="h-10 w-full appearance-none rounded-[6px] border border-[#ebebeb] bg-white pl-8 pr-7 text-[13px] font-medium text-[#171717] transition-colors hover:border-[#d4d4d4] focus:border-[#171717] focus:outline-none focus:ring-2 focus:ring-[#0070f3]/20"
+                className="h-11 w-full appearance-none rounded-xl border border-[#cbd5e1] bg-white pl-8 pr-7 text-[13px] font-semibold text-[#0b1f3a] transition-colors hover:border-[#1d4ed8]/50 focus:border-[#1d4ed8] focus:outline-none focus:ring-2 focus:ring-[#1d4ed8]/20"
               >
                 {SORT_OPTIONS.map((opt) => (
                   <option key={opt.value} value={opt.value}>
@@ -399,7 +400,7 @@ export function DealerDirectory({
               </select>
               <span
                 aria-hidden="true"
-                className="pointer-events-none absolute right-2.5 top-1/2 -translate-y-1/2 text-[10px] text-[#666666]"
+                className="pointer-events-none absolute right-2.5 top-1/2 -translate-y-1/2 text-[10px] text-[#64748b]"
               >
                 ▾
               </span>
@@ -409,17 +410,17 @@ export function DealerDirectory({
       </div>
 
       {/* Results Meta Line */}
-      <div className="mt-4 flex flex-wrap items-center justify-between gap-2 px-0.5 text-[13px] text-[#666666]">
+      <div className="mt-5 flex flex-wrap items-center justify-between gap-2 px-0.5 text-[13px] text-[#475569]">
         <p aria-live="polite" className="tabular-nums">
           Showing{' '}
-          <span className="font-medium text-[#171717]">
+          <span className="font-bold text-[#0b1f3a]">
             {formatNumber(visibleDealers.length)}
           </span>{' '}
           of {formatNumber(dealers.length)} agencies in {area.name}
           {selectedSector !== 'All' && (
             <>
               {' '}
-              · <span className="text-[#171717]">{selectedSector}</span>
+              · <span className="font-semibold text-[#1d4ed8]">{selectedSector}</span>
             </>
           )}
         </p>
@@ -429,7 +430,7 @@ export function DealerDirectory({
             <button
               type="button"
               onClick={() => setExpandedId(null)}
-              className="rounded-[4px] text-[13px] font-medium text-[#4d4d4d] transition-colors hover:text-[#171717] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0070f3]"
+              className="rounded text-[13px] font-semibold text-[#334155] transition-colors hover:text-[#0b1f3a] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1d4ed8]"
             >
               Collapse Open Card
             </button>
@@ -438,7 +439,7 @@ export function DealerDirectory({
             <button
               type="button"
               onClick={resetFilters}
-              className="rounded-[4px] text-[13px] font-medium text-[#0070f3] transition-colors hover:text-[#0761d1] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0070f3]"
+              className="rounded text-[13px] font-semibold text-[#1d4ed8] transition-colors hover:text-[#1e40af] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1d4ed8]"
             >
               Reset Filters
             </button>
@@ -448,26 +449,26 @@ export function DealerDirectory({
 
       {/* Dealer Cards */}
       {visibleDealers.length === 0 ? (
-        <div className="mt-4 rounded-[12px] border border-[#ebebeb] bg-white px-6 py-12 text-center">
-          <div className="mx-auto flex h-11 w-11 items-center justify-center rounded-full border border-[#ebebeb] bg-[#fafafa] text-[#4d4d4d]">
+        <div className="mt-4 rounded-2xl border border-[#e2e8f0] bg-white px-6 py-12 text-center shadow-[0px_1px_2px_rgba(11,31,58,0.04)]">
+          <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-[#eff6ff] text-[#1d4ed8]">
             <Search className="h-5 w-5" aria-hidden="true" />
           </div>
-          <h3 className="mt-4 text-[17px] font-semibold tracking-[-0.02em] text-[#171717]">
+          <h3 className="mt-4 font-display text-[19px] font-bold tracking-[-0.02em] text-[#0b1f3a]">
             No dealers match your current filters
           </h3>
-          <p className="mx-auto mt-1.5 max-w-md text-[14px] text-[#4d4d4d]">
+          <p className="mx-auto mt-1.5 max-w-md text-[14px] text-[#475569]">
             Try choosing “All Sectors”, clearing your search text, or switching back to All Dealers in {area.name}.
           </p>
           <button
             type="button"
             onClick={resetFilters}
-            className="mt-5 inline-flex h-10 items-center justify-center rounded-[6px] bg-[#171717] px-5 text-[14px] font-medium text-white transition-colors hover:bg-[#2e2e2e] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0070f3]"
+            className="mt-5 inline-flex h-10 items-center justify-center rounded-xl bg-[#1d4ed8] px-5 text-[14px] font-semibold text-white transition-colors hover:bg-[#1e40af] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1d4ed8]"
           >
             Show All {dealers.length} Dealers
           </button>
         </div>
       ) : (
-        <div className="mt-4 space-y-3.5">
+        <div className="mt-4 space-y-4">
           {visibleDealers.map((dealer) => (
             <DealerCard
               key={dealer.id}

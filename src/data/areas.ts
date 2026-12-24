@@ -53,6 +53,8 @@ export const AREAS: Area[] = [
     ],
     coverageNote:
       'Excludes permanently and temporarily closed listings. Sectors 10, 12, and 19 had no distinct headquartered listings surfaced in this Google Maps snapshot.',
+    imagePath: '/images/locality-rohini.svg',
+    imageAlt: 'Illustrated skyline of Rohini residential builder floors, parks, and Red Line metro corridor',
   },
   {
     slug: 'dwarka',
@@ -106,6 +108,8 @@ export const AREAS: Area[] = [
     ],
     coverageNote:
       'Excludes permanently and temporarily closed listings. Sectors 2, 9, 15, and 21 had no distinct headquartered listings surfaced in this Google Maps snapshot.',
+    imagePath: '/images/locality-dwarka.svg',
+    imageAlt: 'Illustrated skyline of Dwarka high-rise residential societies, green parks, and Blue Line metro corridor',
   },
 ];
 

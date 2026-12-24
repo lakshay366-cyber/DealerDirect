@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="dSky" x1="600" y1="0" x2="600" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#08203E"/>
+      <stop offset="46%" stop-color="#0E4A7B"/>
+      <stop offset="84%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#E0F2FE"/>
+    </linearGradient>
+    <radialGradient id="dSun" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(275 215) rotate(90) scale(180 260)">
+      <stop offset="0%" stop-color="#FEF08A" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0E4A7B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="dTowerGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#BAE6FD"/>
+    </linearGradient>
+    <linearGradient id="dGround" x1="0" y1="510" x2="0" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#064E3B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#dSky)"/>
+  <rect width="1200" height="675" fill="url(#dSun)"/>
+
+  <!-- Subtle airplane arc (Airport Express cue!) -->
+  <path d="M120 155 Q460 55 830 128" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="6 8"/>
+  <path d="M826 121 L852 132 L822 137 L829 129 Z" fill="#FFFFFF" fill-opacity="0.85"/>
+
+  <!-- Far Dwarka CGHS towers -->
+  <g fill="#0C4A6E" fill-opacity="0.35">
+    <rect x="30" y="290" width="105" height="250"/>
+    <rect x="175" y="240" width="115" height="300"/>
+    <rect x="345" y="275" width="95" height="265"/>
+    <rect x="480" y="210" width="135" height="330"/>
+    <rect x="700" y="235" width="115" height="305"/>
+    <rect x="860" y="195" width="125" height="345"/>
+    <rect x="1030" y="260" width="130" height="280"/>
+  </g>
+
+  <!-- Modern High-Rise Society Towers -->
+  <!-- Tower 1 -->
+  <rect x="80" y="220" width="170" height="330" rx="8" fill="#0B1F3A"/>
+  <rect x="88" y="230" width="154" height="310" rx="4" fill="url(#dTowerGlass)"/>
+  <rect x="80" y="220" width="170" height="9" rx="4" fill="#0284C7"/>
+  <g fill="#0369A1" fill-opacity="0.65">
+    <rect x="106" y="256" width="52" height="20" rx="2"/>
+    <rect x="174" y="256" width="52" height="20" rx="2"/>
+    <rect x="106" y="294" width="52" height="20" rx="2"/>
+    <rect x="174" y="294" width="52" height="20" rx="2"/>
+    <rect x="106" y="332" width="52" height="20" rx="2"/>
+    <rect x="174" y="332" width="52" height="20" rx="2"/>
+    <rect x="106" y="370" width="52" height="20" rx="2"/>
+    <rect x="174" y="370" width="52" height="20" rx="2"/>
+    <rect x="106" y="408" width="52" height="20" rx="2"/>
+    <rect x="174" y="408" width="52" height="20" rx="2"/>
+    <rect x="106" y="446" width="52" height="20" rx="2"/>
+    <rect x="174" y="446" width="52" height="20" rx="2"/>
+  </g>
+
+  <!-- Tower 2 (Twin Luxury High-Rise) -->
+  <rect x="305" y="165" width="195" height="385" rx="8" fill="#0B1F3A"/>
+  <rect x="315" y="176" width="175" height="364" rx="4" fill="#F8FAFC"/>
+  <rect x="305" y="165" width="195" height="10" rx="4" fill="#F59E0B"/>
+  <g fill="#0B1F3A" fill-opacity="0.72">
+    <rect x="334" y="204" width="60" height="24" rx="2"/>
+    <rect x="412" y="204" width="60" height="24" rx="2"/>
+    <rect x="334" y="248" width="60" height="24" rx="2"/>
+    <rect x="412" y="248" width="60" height="24" rx="2"/>
+    <rect x="334" y="292" width="60" height="24" rx="2"/>
+    <rect x="412" y="292" width="60" height="24" rx="2"/>
+    <rect x="334" y="336" width="60" height="24" rx="2"/>
+    <rect x="412" y="336" width="60" height="24" rx="2"/>
+    <rect x="334" y="380" width="60" height="24" rx="2"/>
+    <rect x="412" y="380" width="60" height="24" rx="2"/>
+    <rect x="334" y="424" width="60" height="24" rx="2"/>
+    <rect x="412" y="424" width="60" height="24" rx="2"/>
+    <rect x="334" y="468" width="60" height="24" rx="2"/>
+    <rect x="412" y="468" width="60" height="24" rx="2"/>
+  </g>
+
+  <!-- Tower 3 (Sandstone & Sapphire Gated Plaza) -->
+  <rect x="560" y="245" width="235" height="305" rx="8" fill="#FEF3C7"/>
+  <rect x="560" y="245" width="235" height="10" rx="4" fill="#1D4ED8"/>
+  <g fill="#1E40AF" fill-opacity="0.72">
+    <rect x="582" y="280" width="52" height="28" rx="3"/>
+    <rect x="651" y="280" width="52" height="28" rx="3"/>
+    <rect x="720" y="280" width="52" height="28" rx="3"/>
+    <rect x="582" y="330" width="52" height="28" rx="3"/>
+    <rect x="651" y="330" width="52" height="28" rx="3"/>
+    <rect x="720" y="330" width="52" height="28" rx="3"/>
+    <rect x="582" y="380" width="52" height="28" rx="3"/>
+    <rect x="651" y="380" width="52" height="28" rx="3"/>
+    <rect x="720" y="380" width="52" height="28" rx="3"/>
+    <rect x="582" y="430" width="52" height="28" rx="3"/>
+    <rect x="651" y="430" width="52" height="28" rx="3"/>
+    <rect x="720" y="430" width="52" height="28" rx="3"/>
+  </g>
+
+  <!-- Tower 4 (Tall Glass Commercial Hub) -->
+  <rect x="855" y="145" width="250" height="405" rx="10" fill="#0B1F3A"/>
+  <rect x="868" y="160" width="224" height="378" rx="6" fill="#0284C7" fill-opacity="0.45"/>
+  <rect x="855" y="145" width="250" height="8" rx="4" fill="#38BDF8"/>
+  <g fill="#E0F2FE" fill-opacity="0.55">
+    <rect x="888" y="186" width="54" height="26" rx="2"/>
+    <rect x="954" y="186" width="54" height="26" rx="2"/>
+    <rect x="1020" y="186" width="54" height="26" rx="2"/>
+    <rect x="888" y="232" width="54" height="26" rx="2"/>
+    <rect x="954" y="232" width="54" height="26" rx="2"/>
+    <rect x="1020" y="232" width="54" height="26" rx="2"/>
+    <rect x="888" y="278" width="54" height="26" rx="2"/>
+    <rect x="954" y="278" width="54" height="26" rx="2"/>
+    <rect x="1020" y="278" width="54" height="26" rx="2"/>
+    <rect x="888" y="324" width="54" height="26" rx="2"/>
+    <rect x="954" y="324" width="54" height="26" rx="2"/>
+    <rect x="1020" y="324" width="54" height="26" rx="2"/>
+    <rect x="888" y="370" width="54" height="26" rx="2"/>
+    <rect x="954" y="370" width="54" height="26" rx="2"/>
+    <rect x="1020" y="370" width="54" height="26" rx="2"/>
+  </g>
+
+  <!-- Elevated Metro Line (Blue Line accent cue!) -->
+  <rect x="0" y="516" width="1200" height="14" fill="#0B1F3A"/>
+  <rect x="0" y="513" width="1200" height="4" fill="#38BDF8"/>
+  <g fill="#F8FAFC">
+    <rect x="200" y="494" width="210" height="19" rx="6"/>
+  </g>
+  <rect x="216" y="499" width="28" height="7" rx="1.5" fill="#0284C7"/>
+  <rect x="253" y="499" width="28" height="7" rx="1.5" fill="#0284C7"/>
+  <rect x="290" y="499" width="28" height="7" rx="1.5" fill="#0284C7"/>
+  <rect x="327" y="499" width="28" height="7" rx="1.5" fill="#0284C7"/>
+  <rect x="364" y="499" width="28" height="7" rx="1.5" fill="#0284C7"/>
+
+  <!-- Manicured Green Central Parks -->
+  <path d="M0 548 Q320 528 650 548 T1200 540 L1200 675 L0 675 Z" fill="url(#dGround)"/>
+  <g fill="#10B981">
+    <circle cx="85" cy="560" r="36"/>
+    <circle cx="285" cy="564" r="34"/>
+    <circle cx="535" cy="560" r="38"/>
+    <circle cx="825" cy="564" r="36"/>
+    <circle cx="1125" cy="558" r="38"/>
+  </g>
+  <g fill="#6EE7B7" fill-opacity="0.45">
+    <circle cx="72" cy="548" r="14"/>
+    <circle cx="520" cy="546" r="16"/>
+    <circle cx="812" cy="550" r="14"/>
+  </g>
+  <rect x="0" y="616" width="1200" height="59" fill="#0B1F3A" fill-opacity="0.45"/>
+  <rect x="60" y="642" width="76" height="4" rx="2" fill="#BAE6FD" fill-opacity="0.7"/>
+  <rect x="270" y="642" width="76" height="4" rx="2" fill="#BAE6FD" fill-opacity="0.7"/>
+  <rect x="480" y="642" width="76" height="4" rx="2" fill="#BAE6FD" fill-opacity="0.7"/>
+  <rect x="690" y="642" width="76" height="4" rx="2" fill="#BAE6FD" fill-opacity="0.7"/>
+  <rect x="900" y="642" width="76" height="4" rx="2" fill="#BAE6FD" fill-opacity="0.7"/>
+</svg>
