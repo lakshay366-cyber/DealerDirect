@@ -425,7 +425,7 @@ export default async function AreaPage({ params }: AreaPageProps) {
                   id="other-areas-heading"
                   className="mt-1 font-display text-[24px] font-extrabold tracking-[-0.025em] text-[#0b1f3a]"
                 >
-                  Explore other active locality
+                  Explore other active localities
                 </h2>
               </div>
               <Link
@@ -437,7 +437,7 @@ export default async function AreaPage({ params }: AreaPageProps) {
               </Link>
             </div>
 
-            <div className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2">
+            <div className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {otherAreas.map(({ area: other, dealerCount, withPhoneCount: otherPhones }) => (
                 <Link
                   key={other.slug}

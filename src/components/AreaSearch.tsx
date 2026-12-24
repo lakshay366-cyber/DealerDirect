@@ -110,7 +110,7 @@ export function AreaSearch({ summaries, regions }: AreaSearchProps) {
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Filter by Rohini, Dwarka, sector, PIN code, or metro line…"
+              placeholder="Filter by Rohini, Dwarka, Noida, Gurugram, sector, PIN, or metro…"
               autoComplete="off"
               spellCheck={false}
               className="h-12 w-full rounded-xl border border-[#cbd5e1] bg-[#f8fafc] pl-10 pr-20 text-[15px] text-[#0f172a] placeholder:text-[#64748b] transition-colors focus:border-[#1d4ed8] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#1d4ed8]/20"
@@ -225,7 +225,7 @@ export function AreaSearch({ summaries, regions }: AreaSearchProps) {
             No matching localities found
           </h3>
           <p className="mx-auto mt-1.5 max-w-md text-[14px] text-[#334155]">
-            Currently we cover Rohini and Dwarka. Try searching a sector or PIN code like “110085” or “110075”, or request a new locality on WhatsApp.
+            Currently we cover Rohini, Dwarka, Noida, and Gurugram. Try searching a sector or PIN code like “110085”, “201309”, or “122009”, or request a new locality on WhatsApp.
           </p>
           <div className="mt-5 flex flex-col items-center justify-center gap-2.5 sm:flex-row">
             <button

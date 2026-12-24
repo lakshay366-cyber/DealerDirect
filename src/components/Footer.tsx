@@ -9,11 +9,11 @@ interface FooterProps {
 
 const QUICK_SECTOR_LINKS = [
   { label: 'Rohini Sector 7', href: '/rohini?sector=Sector+7' },
-  { label: 'Rohini Sector 13', href: '/rohini?sector=Sector+13' },
-  { label: 'Prashant Vihar', href: '/rohini?sector=Prashant+Vihar+(Sec+14)' },
   { label: 'Dwarka Sector 10', href: '/dwarka?sector=Sector+10' },
-  { label: 'Dwarka Sector 12', href: '/dwarka?sector=Sector+12' },
-  { label: 'Dwarka Mor', href: '/dwarka?sector=Dwarka+Mor' },
+  { label: 'Noida Sector 62', href: '/noida?sector=Sector+62' },
+  { label: 'Noida Sector 18', href: '/noida?sector=Sector+18' },
+  { label: 'DLF Phase 1', href: '/gurugram?sector=DLF+Phase+1' },
+  { label: 'Golf Course Rd (Sec 43)', href: '/gurugram?sector=Golf+Course+Rd+(Sec+43)' },
 ];
 
 export function Footer({ areas }: FooterProps) {
@@ -66,7 +66,7 @@ export function Footer({ areas }: FooterProps) {
             </Link>
 
             <p className="mt-4 max-w-xs text-[14px] leading-relaxed text-slate-300">
-              Commercial-grade local property dealer directory for Rohini &amp; Dwarka—direct phone numbers, WhatsApp chats, ratings, and Google Maps links on one page.
+              Commercial-grade local property dealer directory for Rohini, Dwarka, Noida &amp; Gurugram—direct phone numbers, WhatsApp chats, ratings, and Google Maps links on one page.
             </p>
             <p className="mt-4 text-[12px] leading-relaxed text-slate-400">
               Snapshot dated {SITE_CONFIG.datasetUpdatedLabel}. Always verify office hours, property title deeds, and RERA registration independently before transacting.
@@ -124,7 +124,7 @@ export function Footer({ areas }: FooterProps) {
                 Add or update your office listing
               </h2>
               <p className="mt-1.5 text-[13px] leading-relaxed text-slate-300">
-                Reach high-intent local buyers searching Rohini and Dwarka with direct phone &amp; WhatsApp buttons.
+                Reach high-intent local buyers searching Rohini, Dwarka, Noida &amp; Gurugram with direct phone &amp; WhatsApp buttons.
               </p>
               <a
                 href={onboardingUrl}

@@ -11,12 +11,12 @@ export const SITE_CONFIG = {
   siteUrl: (
     process.env.NEXT_PUBLIC_SITE_URL?.trim() || 'https://directdealer.in'
   ).replace(/\/$/, ''),
-  tagline: 'Direct access to local property dealers in Rohini & Dwarka.',
+  tagline: 'Direct access to local property dealers across Delhi NCR.',
   description:
-    'Browse 236 local property dealers across Rohini and Dwarka with direct phone numbers, WhatsApp links, Google Maps locations, ratings, and review counts—all on one fast page.',
+    'Browse 423 local property dealers across Rohini, Dwarka, Noida, and Gurugram with direct phone numbers, WhatsApp links, Google Maps locations, ratings, and review counts—all on one fast page.',
   datasetLabel: 'Google Maps local directory snapshot',
-  datasetUpdatedLabel: 'Dec 20, 2026',
-  lastUpdated: '2026-12-20',
+  datasetUpdatedLabel: 'Dec 24, 2026',
+  lastUpdated: '2026-12-24',
   copyrightYear: 2026,
 } as const;
 
@@ -31,6 +31,10 @@ export function formatPhoneDisplay(phone: string): string {
 
   if (local.length === 10 && local.startsWith('11')) {
     return `011 ${local.slice(2, 6)} ${local.slice(6)}`;
+  }
+
+  if (local.length === 10 && (local.startsWith('120') || local.startsWith('124'))) {
+    return `0${local.slice(0, 3)} ${local.slice(3, 6)} ${local.slice(6)}`;
   }
 
   return phone;

@@ -280,7 +280,7 @@ export function Navbar({ areas }: NavbarProps) {
               <Link
                 key={item.slug}
                 href={`/${item.slug}`}
-                className={`rounded-lg px-3 py-2 text-[14px] font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1d4ed8] ${
+                className={`rounded-lg px-2.5 py-2 text-[13.5px] font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1d4ed8] lg:px-3 lg:text-[14px] ${
                   isCurrent
                     ? 'bg-[#eff6ff] font-semibold text-[#1d4ed8]'
                     : 'text-[#334155] hover:bg-[#f1f5f9] hover:text-[#0b1f3a]'
@@ -292,13 +292,13 @@ export function Navbar({ areas }: NavbarProps) {
           })}
           <Link
             href="/#sectors"
-            className="rounded-lg px-3 py-2 text-[14px] font-medium text-[#334155] transition-colors hover:bg-[#f1f5f9] hover:text-[#0b1f3a] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1d4ed8]"
+            className="hidden rounded-lg px-3 py-2 text-[14px] font-medium text-[#334155] transition-colors hover:bg-[#f1f5f9] hover:text-[#0b1f3a] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1d4ed8] lg:inline-flex"
           >
             Sectors
           </Link>
           <Link
             href="/#how-it-works"
-            className="rounded-lg px-3 py-2 text-[14px] font-medium text-[#334155] transition-colors hover:bg-[#f1f5f9] hover:text-[#0b1f3a] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1d4ed8]"
+            className="hidden rounded-lg px-3 py-2 text-[14px] font-medium text-[#334155] transition-colors hover:bg-[#f1f5f9] hover:text-[#0b1f3a] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1d4ed8] xl:inline-flex"
           >
             How It Works
           </Link>

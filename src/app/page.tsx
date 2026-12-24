@@ -71,7 +71,7 @@ const HOW_IT_WORKS_STEPS = [
     icon: MapPin,
     title: 'Choose your locality or sector',
     description:
-      'Open Rohini or Dwarka—or jump directly into your target sector—to view every active office on one fast static page.',
+      'Open Rohini, Dwarka, Noida, or Gurugram—or jump directly into your target sector—to view active offices on one fast static page.',
   },
   {
     index: '02',
@@ -95,37 +95,6 @@ const HOW_IT_WORKS_STEPS = [
   },
 ];
 
-const DIRECTORY_STANDARDS = [
-  {
-    icon: Phone,
-    bar: 'bg-[#1d4ed8]',
-    badge: 'bg-[#eff6ff] text-[#1d4ed8]',
-    title: 'Direct contact numbers',
-    description: '214 of 236 listings include phone numbers; mobile lines open WhatsApp directly with pre-filled messages.',
-  },
-  {
-    icon: Star,
-    bar: 'bg-[#d97706]',
-    badge: 'bg-[#fffbeb] text-[#d97706]',
-    title: 'Ratings & review volume',
-    description: 'Real Google star ratings paired with review counts so trusted, active offices stand out at a glance.',
-  },
-  {
-    icon: Navigation,
-    bar: 'bg-[#059669]',
-    badge: 'bg-[#ecfdf5] text-[#059669]',
-    title: 'Verified Maps pins',
-    description: 'Clean Place ID links take you straight to directions, office photos, and live opening hours on Google Maps.',
-  },
-  {
-    icon: Globe,
-    bar: 'bg-[#0b1f3a]',
-    badge: 'bg-[#eef2f8] text-[#0b1f3a]',
-    title: 'Online presence tags',
-    description: 'Know instantly whether an agency operates a dedicated website, social profile, or offline desk.',
-  },
-];
-
 export default function HomePage() {
   const summaries = getAreaSummaries();
   const regions = getAreaRegions();
@@ -133,6 +102,37 @@ export default function HomePage() {
   const totalWithPhone = getTotalWithPhoneCount();
   const totalTopRated = getTotalTopRatedCount();
   const totalReviews = getTotalReviewCount();
+  const directoryStandards = [
+    {
+      icon: Phone,
+      bar: 'bg-[#1d4ed8]',
+      badge: 'bg-[#eff6ff] text-[#1d4ed8]',
+      title: 'Direct contact numbers',
+      description: `${formatNumber(totalWithPhone)} of ${formatNumber(totalDealers)} listings include phone numbers; mobile lines open WhatsApp directly with pre-filled messages.`,
+    },
+    {
+      icon: Star,
+      bar: 'bg-[#d97706]',
+      badge: 'bg-[#fffbeb] text-[#d97706]',
+      title: 'Ratings & review volume',
+      description: 'Real Google star ratings paired with review counts so trusted, active offices stand out at a glance.',
+    },
+    {
+      icon: Navigation,
+      bar: 'bg-[#059669]',
+      badge: 'bg-[#ecfdf5] text-[#059669]',
+      title: 'Verified Maps pins',
+      description: 'Clean Place ID links take you straight to directions, office photos, and live opening hours on Google Maps.',
+    },
+    {
+      icon: Globe,
+      bar: 'bg-[#0b1f3a]',
+      badge: 'bg-[#eef2f8] text-[#0b1f3a]',
+      title: 'Online presence tags',
+      description: 'Know instantly whether an agency operates a dedicated website, social profile, or offline desk.',
+    },
+  ];
+
   const onboardingUrl = buildAgencyOnboardingUrl();
 
   const sectorHighlights = AREAS.map((area) => {
@@ -183,18 +183,18 @@ export default function HomePage() {
               </h1>
 
               <p className="mt-4 max-w-2xl text-[16px] leading-[1.6] text-slate-200 sm:text-[18px]">
-                Skip scattered search tabs and middlemen. Compare {formatNumber(totalDealers)} active real-estate agencies across Rohini and Dwarka—call, WhatsApp, or open Google Maps straight from one page.
+                Skip scattered search tabs and middlemen. Compare {formatNumber(totalDealers)} active real-estate agencies across Rohini, Dwarka, Noida, and Gurugram—call, WhatsApp, or open Google Maps straight from one page.
               </p>
 
-              {/* Floating White Quick-Launch Bar */}
+              {/* Floating White Quick-Launch Bar (2×2 grid for all 4 NCR hubs) */}
               <div className="mt-7 rounded-2xl border border-white/15 bg-white p-2.5 shadow-[0px_18px_40px_-14px_rgba(0,0,0,0.45)] sm:p-3">
-                <div className="flex flex-col gap-2.5 sm:flex-row sm:items-center">
+                <div className="flex flex-col gap-2.5 sm:flex-row sm:items-stretch">
                   <div className="grid flex-1 grid-cols-2 gap-2">
                     {summaries.map(({ area, dealerCount }) => (
                       <Link
                         key={area.slug}
                         href={`/${area.slug}`}
-                        className="group flex h-12 items-center justify-between gap-2 rounded-xl border border-[#e2e8f0] bg-[#f8fafc] px-3.5 text-[#0b1f3a] transition-colors hover:border-[#1d4ed8] hover:bg-[#eff6ff] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1d4ed8]"
+                        className="group flex h-11 items-center justify-between gap-2 rounded-xl border border-[#e2e8f0] bg-[#f8fafc] px-3.5 text-[#0b1f3a] transition-colors hover:border-[#1d4ed8] hover:bg-[#eff6ff] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1d4ed8]"
                       >
                         <span className="inline-flex min-w-0 items-center gap-2">
                           <MapPin className="h-4 w-4 shrink-0 text-[#1d4ed8]" aria-hidden="true" />
@@ -211,9 +211,9 @@ export default function HomePage() {
 
                   <a
                     href="#localities"
-                    className="inline-flex h-12 shrink-0 items-center justify-center gap-2 rounded-xl bg-[#1d4ed8] px-6 text-[14px] font-bold text-white shadow-sm transition-colors hover:bg-[#1e40af] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1d4ed8] focus-visible:ring-offset-2"
+                    className="inline-flex min-h-[44px] shrink-0 items-center justify-center gap-2 rounded-xl bg-[#1d4ed8] px-5 text-[14px] font-bold text-white shadow-sm transition-colors hover:bg-[#1e40af] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1d4ed8] focus-visible:ring-offset-2"
                   >
-                    <span>Browse Directory</span>
+                    <span>Browse All</span>
                     <ArrowRight className="h-4 w-4" aria-hidden="true" />
                   </a>
                 </div>
@@ -243,7 +243,7 @@ export default function HomePage() {
                       Live Directory Snapshot
                     </p>
                     <h2 className="mt-1 font-display text-[19px] font-bold tracking-[-0.02em] text-[#0b1f3a]">
-                      Rohini &amp; Dwarka Coverage
+                      Delhi NCR Coverage ({AREAS.length} Hubs)
                     </h2>
                   </div>
                   <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#0b1f3a] text-[#fbbf24]">
@@ -296,7 +296,7 @@ export default function HomePage() {
                       {formatNumber(totalReviews)}
                     </dd>
                     <p className="mt-1.5 text-[11px] font-medium text-[#475569]">
-                      Across both localities
+                      Across all {AREAS.length} localities
                     </p>
                   </div>
                 </dl>
@@ -395,7 +395,16 @@ export default function HomePage() {
 
           <div className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-2">
             {sectorHighlights.map(({ area, topSectors }) => {
-              const isRohini = area.slug === 'rohini';
+              const accentMap: Record<string, { dot: string; icon: string }> = {
+                rohini: { dot: 'bg-[#1d4ed8]', icon: 'text-[#1d4ed8]' },
+                dwarka: { dot: 'bg-[#059669]', icon: 'text-[#059669]' },
+                noida: { dot: 'bg-[#d97706]', icon: 'text-[#d97706]' },
+                gurugram: { dot: 'bg-[#4338ca]', icon: 'text-[#4338ca]' },
+              };
+              const accent = accentMap[area.slug] ?? {
+                dot: 'bg-[#0b1f3a]',
+                icon: 'text-[#1d4ed8]',
+              };
               return (
                 <div
                   key={area.slug}
@@ -404,9 +413,7 @@ export default function HomePage() {
                   <div className="flex items-center justify-between gap-2">
                     <div className="flex items-center gap-2.5">
                       <span
-                        className={`h-3 w-3 rounded-full ${
-                          isRohini ? 'bg-[#1d4ed8]' : 'bg-[#059669]'
-                        }`}
+                        className={`h-3 w-3 rounded-full ${accent.dot}`}
                         aria-hidden="true"
                       />
                       <h3 className="font-display text-[20px] font-bold tracking-[-0.02em] text-[#0b1f3a]">
@@ -431,9 +438,7 @@ export default function HomePage() {
                       >
                         <span className="inline-flex min-w-0 items-center gap-2">
                           <MapPin
-                            className={`h-3.5 w-3.5 shrink-0 ${
-                              isRohini ? 'text-[#1d4ed8]' : 'text-[#059669]'
-                            }`}
+                            className={`h-3.5 w-3.5 shrink-0 ${accent.icon}`}
                             aria-hidden="true"
                           />
                           <span className="truncate text-[14px] font-semibold text-[#0b1f3a]">
@@ -530,7 +535,7 @@ export default function HomePage() {
           </div>
 
           <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {DIRECTORY_STANDARDS.map((item) => {
+            {directoryStandards.map((item) => {
               const Icon = item.icon;
               return (
                 <div
@@ -569,7 +574,7 @@ export default function HomePage() {
                   Put your property agency in front of active local buyers.
                 </h2>
                 <p className="mt-4 text-[15px] leading-[1.65] text-slate-200 sm:text-[16px]">
-                  Missing a phone number, website, or entire office listing in Rohini or Dwarka? Message our onboarding desk on WhatsApp to add or update your agency card.
+                  Missing a phone number, website, or entire office listing in Rohini, Dwarka, Noida, or Gurugram? Message our onboarding desk on WhatsApp to add or update your agency card.
                 </p>
 
                 <ul className="mt-6 space-y-2.5 text-[14px] text-slate-100">
